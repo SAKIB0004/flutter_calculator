@@ -13,19 +13,10 @@ A beautiful and functional calculator app built with Flutter. This app supports 
 
 ---
 
-## 🎥 Demo
-
-[📥Demo Video](readme_video/video1.webm)
-
-<details>
-  <summary>Click to view inline (if supported)</summary>
-
-<video src="readme_video/video1.webm" controls width="100%"></video>
-
-</details>
-
 ## 📸 Screenshots
 
-| Buttons Layout |
-|----------------|
-| ![UI](readme_video/1.png) |
+### 🔘 Buttons Layout
+
+<p align="center">
+  <img src="readme_video/1.png" alt="Buttons Layout UI" width="300">
+</p>
