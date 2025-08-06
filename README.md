@@ -1,16 +1,31 @@
-# flutter_calculator
+# 🧮 Flutter Calculator App
 
-A new Flutter project.
+A beautiful and functional calculator app built with Flutter. This app supports basic arithmetic operations and shows the history of the latest button presses.
 
-## Getting Started
+## 📱 Features
 
-This project is a starting point for a Flutter application.
+- ✅ Basic arithmetic operations: `+`, `-`, `×`, `÷`
+- ✅ Real-time expression and result display
+- ✅ Operator and decimal support
+- ✅ Clear (`AC`), delete (`DEL`), percentage (`%`), and equals (`=`) functionality
+- ✅ Button press history display
+- ✅ Clean UI with responsive layout
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🎥 Demo
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+[📥Demo Video](readme_video/video1.webm)
+
+<details>
+  <summary>Click to view inline (if supported)</summary>
+
+<video src="readme_video/video1.webm" controls width="100%"></video>
+
+</details>
+
+## 📸 Screenshots
+
+| Buttons Layout |
+|----------------|
+| ![UI](readme_video/1.png) |
